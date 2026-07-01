@@ -44,7 +44,7 @@ I systematically resolved each vulnerability by implementing a layered security 
 - **Cloud Provider:** Amazon Web Services (AWS)
 - **Core Infrastructure:** Amazon VPC, Amazon EC2, Amazon RDS (MySQL), Amazon S3, Application Load Balancer (ALB)
 - **Security & Networking:** AWS WAF, NAT Gateway, Internet Gateway, AWS IAM, Security Groups
-- **Environment:** Node.js, Linux, Docker, AWS CLI
+- **Environment:** Node.js, Linux, AWS CLI
 
 ---
 
